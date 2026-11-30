@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Legt beim Start des Live-Systems den Benutzer "radj" an (ohne Passwort, mit sudo)
+# und aktiviert die Radj-Standardeinstellungen (dconf) für den Budgie-Desktop.
+set -euo pipefail
+
+if ! id radj >/dev/null 2>&1; then
+  groups=()
+  for g in wheel audio video storage optical network input lp; do
+    getent group "$g" >/dev/null && groups+=("$g")
+  done
+  useradd -m -u 1000 -G "$(IFS=,; echo "${groups[*]}")" -s /bin/bash -c "Radj Live" radj
+  passwd -d radj >/dev/null
+fi
+
+# dconf-Datenbank "radj" (Theme, Wallpaper) neu erzeugen
+command -v dconf >/dev/null && dconf update || true

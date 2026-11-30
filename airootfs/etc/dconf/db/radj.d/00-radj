@@ -1,0 +1,10 @@
+[org/gnome/desktop/interface]
+color-scheme='prefer-dark'
+gtk-theme='Materia-dark'
+icon-theme='Papirus-Dark'
+font-name='DejaVu Sans 10'
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/radj/radj-brotbaum.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/radj/radj-brotbaum.jpg'
+picture-options='zoom'

@@ -1,0 +1,8 @@
+NAME="Radj"
+PRETTY_NAME="Radj Linux"
+ID=radj
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;230;126;34"
+HOME_URL="https://radj.example"
+LOGO=radj

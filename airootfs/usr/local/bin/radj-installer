@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+# Startet den Installer (archinstall) im Live-System und hält das Fenster
+# nach dem Beenden offen, damit Fehlermeldungen lesbar bleiben.
+set -u
+
+if ! command -v archinstall >/dev/null 2>&1; then
+  echo "archinstall wurde nicht gefunden. Bitte das ISO neu bauen." >&2
+  read -rp "Enter drücken zum Schließen ..." _ || true
+  exit 1
+fi
+
+clear
+cat <<'EOF'
+============================================================
+  Radj Linux – Installation
+============================================================
+  Gleich startet archinstall, der textbasierte Installer.
+
+  Hinweise:
+   * Zuerst die Ziel-Festplatte auswählen (alle Daten darauf
+     werden gelöscht!).
+   * Als Desktop am besten "Budgie" bzw. die gewünschten
+     Pakete auswählen.
+   * Netzwerk: NetworkManager ist im Live-System aktiv.
+   * Mit Strg+C kannst du den Installer jederzeit abbrechen.
+
+  Das Live-System bleibt während der Installation nutzbar.
+============================================================
+
+EOF
+
+sudo archinstall
+rc=$?
+
+echo
+if ((rc == 0)); then
+  echo "archinstall wurde beendet. Viel Erfolg mit dem neuen System!"
+else
+  echo "archinstall wurde mit Fehlercode $rc beendet."
+  echo "Du kannst das Fenster offen lassen und die Meldung oben prüfen."
+fi
+echo
+read -rp "Enter drücken zum Schließen ..." _ || true

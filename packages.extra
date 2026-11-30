@@ -1,0 +1,47 @@
+# Zusätzliche Pakete für Radj (werden an packages.x86_64 angehängt)
+
+# Werkzeuge
+fastfetch
+git
+neovim
+htop
+sudo
+gparted
+
+# Grafische Oberfläche: Budgie 10.10 (nur Wayland, Compositor labwc)
+budgie-desktop
+budgie-desktop-view
+budgie-control-center
+budgie-backgrounds
+sddm
+xorg-server
+mesa
+nautilus
+gnome-terminal
+gvfs
+file-roller
+xdg-user-dirs
+ttf-dejavu
+noto-fonts
+
+# Netzwerk
+networkmanager
+network-manager-applet
+
+# Ton
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+pavucontrol
+
+# Live-System / Komfort
+gnome-disk-utility
+xdg-desktop-portal-gtk
+noto-fonts-emoji
+
+# Browser
+firefox
+
+# Gast-Tools für QEMU/VM-Tests
+spice-vdagent

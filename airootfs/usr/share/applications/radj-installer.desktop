@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Radj installieren
+Comment=Radj Linux auf die Festplatte installieren (archinstall)
+Exec=gnome-terminal --title="Radj installieren" -- /usr/local/bin/radj-installer
+Icon=radj
+Terminal=false
+Categories=System;
+Keywords=install;archinstall;radj;setup;
+StartupNotify=true
