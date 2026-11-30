@@ -1,0 +1,14 @@
+# remove from airootfs
+# Setzt das Radj-Branding, nachdem das Paket "filesystem" die Standarddateien
+# installiert hat. So gibt es keinen Dateikonflikt beim pacstrap.
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Package
+Target = filesystem
+
+[Action]
+Description = Radj-Branding für /etc/issue und /usr/lib/os-release anwenden...
+When = PostTransaction
+Depends = coreutils
+Exec = /bin/sh -c "install -Dm644 /usr/share/radj/os-release /usr/lib/os-release && install -Dm644 /usr/share/radj/issue /etc/issue"
