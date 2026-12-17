@@ -1,8 +1,10 @@
-NAME="Radj"
+NAME="Radj Linux"
 PRETTY_NAME="Radj Linux"
 ID=radj
 ID_LIKE=arch
 BUILD_ID=rolling
 ANSI_COLOR="38;2;230;126;34"
-HOME_URL="https://radj.example"
+HOME_URL="https://github.com/TheToxy1337/radj-linux"
+SUPPORT_URL="https://github.com/TheToxy1337/radj-linux/issues"
+BUG_REPORT_URL="https://github.com/TheToxy1337/radj-linux/issues"
 LOGO=radj

@@ -3,7 +3,7 @@
 
 iso_name="radj"
 iso_label="RADJ_$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y%m)"
-iso_publisher="Radj Linux <https://radj.example>"
+iso_publisher="Radj Linux <https://github.com/TheToxy1337/radj-linux>"
 iso_application="Radj Linux Live/Rescue ISO"
 iso_version="$(date --date="@${SOURCE_DATE_EPOCH:-$(date +%s)}" +%Y.%m.%d)"
 install_dir="radj"
