@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Radj installieren
+Comment=Radj Linux auf diesem Computer installieren
+Exec=/usr/local/bin/radj-installer-autostart
+Icon=/usr/share/pixmaps/radj.png
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+StartupNotify=true

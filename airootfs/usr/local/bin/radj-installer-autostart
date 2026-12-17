@@ -1,0 +1,5 @@
+#!/bin/sh
+# Öffnet den grafischen Radj-Installer automatisch im Live-System.
+# Kurz warten, bis die Budgie-Sitzung vollständig bereit ist.
+sleep 8
+exec /usr/local/bin/radj-installer

@@ -24,7 +24,9 @@ file_permissions=(
   ["/usr/local/bin/livecd-sound"]="0:0:755"
   ["/usr/local/bin/radj-live-user"]="0:0:755"
   ["/usr/local/bin/radj-installer"]="0:0:755"
+  ["/usr/local/bin/radj-installer-autostart"]="0:0:755"
   ["/etc/sudoers.d/10-radj"]="0:0:440"
   ["/etc/skel/Desktop/install-radj.desktop"]="0:0:644"
+  ["/etc/xdg/autostart/radj-installer.desktop"]="0:0:644"
   ["/usr/share/applications/radj-installer.desktop"]="0:0:644"
 )

@@ -8,3 +8,14 @@ font-name='DejaVu Sans 10'
 picture-uri='file:///usr/share/backgrounds/radj/radj-brotbaum.jpg'
 picture-uri-dark='file:///usr/share/backgrounds/radj/radj-brotbaum.jpg'
 picture-options='zoom'
+
+[org/gnome/desktop/session]
+idle-delay=uint32 0
+
+[org/gnome/desktop/screensaver]
+lock-delay=uint32 0
+lock-enabled=false
+idle-activation-enabled=false
+
+[org/buddiesofbudgie/budgie-desktop-view]
+show=true

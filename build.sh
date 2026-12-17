@@ -32,6 +32,8 @@ grep -vE '^\s*(#|$)' "$HERE/packages.extra" >> "$PROFILE/packages.x86_64"
 # 3) Branding, Desktop-Konfiguration und Dienste in das Live-System kopieren
 #    (-a behält Symlinks, --remove-destination ersetzt vorhandene Dateien/Links)
 cp -a --remove-destination "$HERE/airootfs/." "$PROFILE/airootfs/"
+# Systemdateien im Live-System gehören root, nicht dem Build-Benutzer.
+chown -R root:root "$PROFILE/airootfs"
 
 # 3b) Releng nutzt systemd-networkd/iwd; Radj nutzt NetworkManager -> Konflikte entfernen
 SYS="$PROFILE/airootfs/etc/systemd/system"

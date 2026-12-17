@@ -1,0 +1,10 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Path
+Target = usr/bin/dconf
+
+[Action]
+Description = Radj: dconf-Systemdatenbank kompilieren...
+When = PostTransaction
+Exec = /usr/bin/dconf update

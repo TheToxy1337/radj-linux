@@ -1,0 +1,11 @@
+[Trigger]
+Operation = Install
+Operation = Upgrade
+Type = Path
+Target = usr/share/budgie-desktop/labwc/rc.xml
+Target = usr/lib/budgie-desktop/labwc_bridge.py
+
+[Action]
+Description = Radj: Budgie-labwc-Konfiguration für labwc 0.20 bereinigen...
+When = PostTransaction
+Exec = /usr/local/lib/radj/fix-budgie-labwc.py
